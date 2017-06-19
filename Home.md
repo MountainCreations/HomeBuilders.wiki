@@ -8,3 +8,4 @@ Custom home building is trending nowadays. The reason is people want to build a 
 
 We at Mountain Creations, build the best quality custom homes in North Vancouver that everyone loves. We are the professional, credible and experienced [Custom Home Builders in North Vancouver](http://www.mountaincreations.ca/).
 
+![](http://www.mountaincreations.ca/img/mc-logo-blue-horiz.svg)
